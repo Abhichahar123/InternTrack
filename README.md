@@ -172,6 +172,10 @@ InternTrack/
 
 > If port 5000 is already taken (on macOS the AirPlay Receiver uses it), change `PORT` in
 > `server/.env` and `VITE_API_URL` in `client/.env` to match.
+>
+> `Failed to start server: connect ECONNREFUSED 127.0.0.1:27017` means no MongoDB is running
+> at the address in `MONGO_URI`. Start your local MongoDB, or set `MONGO_URI` to a MongoDB
+> Atlas connection string.
 
 ## Environment variables
 

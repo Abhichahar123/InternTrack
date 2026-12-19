@@ -23,6 +23,7 @@ async function start() {
     });
   } catch (err) {
     console.error('Failed to start server:', err.message);
+    console.error('Is MongoDB running, and is MONGO_URI in server/.env correct?');
     process.exit(1);
   }
 }
