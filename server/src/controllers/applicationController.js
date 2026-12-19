@@ -3,7 +3,15 @@ const { ApiError } = require('../middleware/errorHandler');
 
 // Fields a user is allowed to set. Anything else in req.body (for example
 // `user`) is ignored, so nobody can assign an application to another account.
-const EDITABLE_FIELDS = ['company', 'role', 'status', 'jobLink', 'appliedDate', 'deadline', 'notes'];
+const EDITABLE_FIELDS = [
+  'company',
+  'role',
+  'status',
+  'jobLink',
+  'appliedDate',
+  'deadline',
+  'notes',
+];
 
 function pickEditableFields(body) {
   const data = {};

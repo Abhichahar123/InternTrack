@@ -16,10 +16,7 @@ async function registerAndGetToken(name, email) {
 
 // Create an application as the given user and return the response.
 function createApplication(token, data) {
-  return request(app)
-    .post('/api/applications')
-    .set('Authorization', `Bearer ${token}`)
-    .send(data);
+  return request(app).post('/api/applications').set('Authorization', `Bearer ${token}`).send(data);
 }
 
 // A "YYYY-MM-DD" date string `days` days from today (UTC), like the date input sends.
