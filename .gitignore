@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets)
+.env
+
+# Build output and test coverage
+dist/
+coverage/
+
+# Personal study notes (not part of the submission)
+LEARNING_NOTES.md
+
+# OS / editor noise
+.DS_Store
+*.log
